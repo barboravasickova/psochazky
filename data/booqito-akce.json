@@ -1,6 +1,6 @@
 {
   "source": "https://psochazky.booqito.com/",
-  "syncedAt": "2026-12-07T13:58:53.438Z",
+  "syncedAt": "2026-12-08T14:45:51.586Z",
   "items": [
     {
       "title": "Vodítková socializace - ÚT v 18:00",
@@ -9,7 +9,7 @@
       "price": "od 220 Kč",
       "city": "Brno",
       "badges": [
-        "DOSTUPNÉ 8.12.",
+        "DOSTUPNÉ DNES",
         "18:00"
       ],
       "status": "available"
@@ -34,7 +34,7 @@
       "city": "Brno",
       "badges": [
         "DOSTUPNÉ 15.1.",
-        "15:00"
+        "17:00"
       ],
       "status": "available"
     },
