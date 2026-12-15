@@ -1,6 +1,6 @@
 {
   "source": "https://psochazky.booqito.com/",
-  "syncedAt": "2026-12-14T19:51:58.838Z",
+  "syncedAt": "2026-12-15T23:37:34.774Z",
   "items": [
     {
       "title": "Vodítková socializace - ÚT v 18:00",
@@ -9,7 +9,7 @@
       "price": "od 220 Kč",
       "city": "Brno",
       "badges": [
-        "DOSTUPNÉ 15.12.",
+        "DOSTUPNÉ 5.1.",
         "18:00"
       ],
       "status": "available"
@@ -23,6 +23,18 @@
       "badges": [
         "DOSTUPNÉ 19.12.",
         "9:00"
+      ],
+      "status": "available"
+    },
+    {
+      "title": "Individuál VE DVOJICI - Kohoutovice u TATRANU",
+      "url": "https://psochazky.booqito.com/individual-ve-dvojici-kohoutovice-u-tatranu-p9023",
+      "image": "https://www.skvelecesko.cz/upload/1790532169_6ab95a498b294_310x186.jpg",
+      "price": "od 600 Kč",
+      "city": "Brno",
+      "badges": [
+        "DOSTUPNÉ 17.12.",
+        "16:00"
       ],
       "status": "available"
     },
