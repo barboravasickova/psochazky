@@ -18,7 +18,7 @@
           "items": [
             {
               "title": "Procházka vodítková",
-              "amount": "220 Kč",
+              "amount": "240 Kč",
               "unitSuffix": "/ tým",
               "meta": "Cca 1,5 hodiny",
               "variant": "card",
@@ -29,7 +29,7 @@
             },
             {
               "title": "Procházka PRO",
-              "amount": "220 Kč",
+              "amount": "240 Kč",
               "unitSuffix": "/ tým",
               "meta": "Cca 2 hodiny",
               "variant": "card",
@@ -88,7 +88,7 @@
             },
             {
               "title": "Permanentka 5× individuální trénink",
-              "amount": "3 500 Kč",
+              "amount": "4 000 Kč",
               "meta": "5 lekcí po 60 minutách",
               "variant": "card"
             }
